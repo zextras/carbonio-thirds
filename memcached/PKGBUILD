@@ -1,6 +1,6 @@
 pkgname="carbonio-memcached"
-pkgver="1.6.45" # renovate: datasource=github-tags depName=memcached/memcached
-pkgrel="3"
+pkgver="1.6.46" # renovate: datasource=github-tags depName=memcached/memcached
+pkgrel="1"
 pkgdesc="Distributed memory object caching system"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -47,7 +47,7 @@ source=(
   "sd_notify.patch"
 )
 sha256sums=(
-  'd362c64e6d8d5287153501eabf7c85b4a761432fbf53f5d7b085d0bb1653c1dd'
+  'a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e'
   '0cd06de30fe49858f1d0457ee5d8874bd8a688d110ce16d155e28d7804c4acaa'
   'c32bf56d9de4b75e9de6bbe1f8a055d86409e0c54c25e04a23135f1d52330b40'
   '8d25760595a59a5ca1f014093693caf911f5397ebce00752abcfa0db4a505c36'
