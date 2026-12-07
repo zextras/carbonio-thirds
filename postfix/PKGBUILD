@@ -1,6 +1,6 @@
 pkgname="carbonio-postfix"
-pkgver="3.11.7" # renovate: datasource=repology depName=arch/postfix
-pkgrel="4"
+pkgver="3.11.8" # renovate: datasource=repology depName=arch/postfix
+pkgrel="1"
 pkgdesc="Fast, easy to administer, secure mail server"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -72,7 +72,7 @@ source=(
   "uname-wrap"
 )
 sha256sums=(
-  'a2f3242345753448072177fae83c322a403c9263696996406201145dab8e8625'
+  '244bca208c86f678ad0a72ff1f744ec8ef922ccf3310851f6c992ff44bb5b4ff'
   '53de6b236b89320810244552573a5e1821f2003649e4b5d40800d9540132480f'
   '1cfe3fd5c8d8d0acdcd84b94c35479084bc8486a6cc7f4b4d83dd12dd09299f5'
   'c5d5282ffdc80aefdaa3c50e3d1bc8190b4fcd9bc50ce71bbf2c7b364bac4be2'
