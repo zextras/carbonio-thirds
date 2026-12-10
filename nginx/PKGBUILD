@@ -1,5 +1,5 @@
 pkgname="carbonio-nginx"
-pkgver="1.30.8" # renovate: datasource=github-tags depName=nginx/nginx
+pkgver="1.30.9" # renovate: datasource=github-tags depName=nginx/nginx
 pkgrel="1"
 pkgdesc="Lightweight HTTP server and IMAP/POP3 proxy server"
 arch=('aarch64' 'x86_64')
@@ -70,7 +70,7 @@ source=(
   "systemd-tmpfile.conf"
 )
 sha256sums=(
-  'f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1'
+  'ac9d2bdee6da1f98e12eedf25775048dab2ca2253a4979f54f0402eaaf414039'
   'SKIP'
   'SKIP'
   'SKIP'
