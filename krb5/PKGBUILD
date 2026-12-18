@@ -1,5 +1,5 @@
 pkgname="carbonio-krb5"
-pkgver="1.22.3" # renovate: datasource=github-tags depName=krb5/krb5
+pkgver="1.22.5" # renovate: datasource=github-tags depName=krb5/krb5
 pkgrel="1"
 pkgdesc="The Kerberos network authentication system"
 arch=('aarch64' 'x86_64')
@@ -15,7 +15,7 @@ priority="optional"
 source=(
   "https://web.mit.edu/kerberos/dist/krb5/${pkgver%.*}/krb5-${pkgver}.tar.gz"
 )
-sha256sums=('fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b')
+sha256sums=('b46a99a5e56ea8f027e9315dd0a149f37b72257d56c61d415d6293d43674f43d')
 
 build() {
 
