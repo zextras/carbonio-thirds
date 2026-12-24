@@ -1,6 +1,6 @@
 pkgname="carbonio-nginx"
 pkgver="1.30.9" # renovate: datasource=github-tags depName=nginx/nginx
-pkgrel="1"
+pkgrel="2"
 pkgdesc="Lightweight HTTP server and IMAP/POP3 proxy server"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -107,6 +107,9 @@ _package() {
     "${pkgdir}/usr/lib/tmpfiles.d/${pkgname}.conf"
 
   rm -rf "${pkgdir}/run"
+
+  # Owned by carbonio-core: shipping it resets the owner to root on upgrade
+  rmdir "${pkgdir}/opt/zextras/log"
 }
 
 _package_systemd() {
