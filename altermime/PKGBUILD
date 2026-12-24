@@ -9,7 +9,7 @@ license=('BSD-2-Clause')
 section="utils"
 priority="optional"
 source=(
-  "https://pldaniels.com/altermime/altermime-${pkgver}.tar.gz"
+  "https://deb.debian.org/debian/pool/main/a/altermime/altermime_${pkgver}.orig.tar.gz"
   "altermime-0.3.10-fprintf-compiler-error.patch"
   "altermime-0.3.10-cflags.patch"
   "altermime-disclaimers.patch"
